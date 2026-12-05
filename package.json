@@ -32,5 +32,8 @@
     "playwright": "1.62.0",
     "typescript": "5.9.3",
     "vite": "7.3.6"
+  },
+  "dotrino": {
+    "site": "ar"
   }
 }
